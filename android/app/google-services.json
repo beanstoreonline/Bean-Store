@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "478646333764",
+    "project_id": "bean-store-official",
+    "storage_bucket": "bean-store-official.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478646333764:android:6048b9734def32812ba711",
+        "android_client_info": {
+          "package_name": "com.example.bean_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCogamR4WN05lQnIhAbVY9f6eIzzRM8oJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
